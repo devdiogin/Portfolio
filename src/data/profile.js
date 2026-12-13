@@ -1,6 +1,6 @@
 export const profile = {
   name: 'Diogenes Lucas Souza Cassimiro',
-  title: 'Desenvolvedor Backend Java | Spring Boot | APIs REST | DevOps',
+  title: 'Desenvolvedor Backend Java | Spring Boot | DevOps',
   linkedinUrl: 'https://www.linkedin.com/in/dev-cassimiro/',
   githubUrl: 'https://github.com/devdiogin',
   email: 'mailto:diogenes.cassimiro.dev@gmail.com',
