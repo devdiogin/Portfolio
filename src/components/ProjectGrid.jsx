@@ -1,21 +1,30 @@
 import { ProjectCard } from './ProjectCard';
 import { projects } from '../data/projects';
 
-export function ProjectGrid() {
-  const sorted = [...projects].sort((a, b) => {
-    if (a.featured && !b.featured) return -1;
-    if (!a.featured && b.featured) return 1;
-    return 0;
-  });
+const projectGroups = [
+  { id: 'featured-projects', title: 'Em destaque', featured: true },
+  { id: 'additional-projects', title: 'Complementares', featured: false },
+];
 
+export function ProjectGrid() {
   return (
-    <section aria-label="Projetos">
-      <p className="section-label">PROJECTS</p>
-      <div className="project-grid">
-        {sorted.map((project) => (
-          <ProjectCard key={project.id} project={project} />
-        ))}
-      </div>
+    <section id="projetos" className="portfolio-section" aria-labelledby="projects-heading" tabIndex={-1}>
+      <h2 id="projects-heading" className="section-label">PROJETOS</h2>
+      {projectGroups.map(({ id, title, featured }) => {
+        const groupProjects = projects.filter((project) => Boolean(project.featured) === featured);
+        if (!groupProjects.length) return null;
+
+        return (
+          <section key={id} className="project-group" aria-labelledby={id}>
+            <h3 id={id} className="project-group-title">{title}</h3>
+            <div className="project-grid">
+              {groupProjects.map((project) => (
+                <ProjectCard key={project.id} project={project} />
+              ))}
+            </div>
+          </section>
+        );
+      })}
     </section>
   );
 }

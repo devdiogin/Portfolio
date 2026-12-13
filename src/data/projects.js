@@ -1,44 +1,97 @@
-/**
- * ──────────────────────────────────────────────────────────────────────
- * SEUS PROJETOS — edite este arquivo para atualizar o portfólio.
- * ──────────────────────────────────────────────────────────────────────
- *
- * Campos disponíveis:
- *   id          — identificador único (qualquer string, sem espaços)
- *   title       — nome do projeto
- *   description — descrição curta (2-3 frases)
- *   stack       — array de tecnologias  ["Java", "Spring Boot", ...]
- *   repoUrl     — URL do repositório GitHub (ou null)
- *   deployUrl   — URL do deploy/demo (ou null)
- *   featured    — true → aparece no topo com destaque
- */
-
 export const projects = [
-  // {
-  //   id: "carrara-odontologia",
-  //   title: "Carrara Odontologia",
-  //   description: "API RESTful em Spring Boot para gestão completa de clínica odontológica. Gerencia doutores, pacientes, sessões, pagamentos e prescrições com autenticação JWT, notificações por e-mail e monitoramento via Prometheus. Em produção — backend em VM na Oracle Cloud e frontend na Vercel.",
-  //   stack: ["Java", "Spring Boot", "Spring Security", "JWT", "PostgreSQL", "Docker", "GitHub Actions", "Swagger/OpenApi", "Oracle Cloud", "Vercel"],
-  //   repoUrl: null,
-  //   deployUrl: "https://www.carraraodontologia.com.br/",
-  //   featured: true,
-  // },
   {
-    id: "carrara-odontologia-api",
-    title: "Carrara Odontologia API",
-    description: "API RESTful em Spring Boot para gestão completa de clínica odontológica. Gerencia doutores, pacientes, sessões, pagamentos e prescrições com autenticação JWT, notificações por e-mail e monitoramento via Prometheus.",
-    stack: ["Java", "Spring Boot", "Spring Security", "JWT", "PostgreSQL", "Docker", "GitHub Actions", "Swagger", "Oracle Cloud", "Vercel"],
+    id: 'carrara-odontologia-api',
+    title: 'Carrara Odontologia API',
+    category: 'Backend',
+    status: 'Em produção',
+    description: 'API REST para gestão de profissionais, pacientes, sessões, pagamentos e prescrições para clínica odontológica.',
+    highlights: [
+      'Autenticação e autorização com JWT.',
+      'Versionamento de banco de dados com Flyway.',
+      'Documentação OpenAPI.',
+      'Monitoramento com Actuator e Prometheus.',
+      'Pipeline de CI/CD.',
+    ],
+    stack: ['Java', 'Spring Boot', 'Spring Security', 'PostgreSQL', 'Docker', 'GitHub Actions', 'Oracle Cloud'],
     repoUrl: null,
-    deployUrl: "https://www.carraraodontologia.com.br/",
+    deployUrl: 'https://app.carraraodontologia.com.br/login',
     featured: true,
   },
   {
-    id: "banking-platform-microsservices",
-    title: "Banking Platform Microsservices",
-    description: "Plataforma bancária composta por microsserviços Java Spring Boot, com autenticação Keycloak, banco de dados PostgreSQL, filas RabbitMQ e Kafka, balanceamento de carga com Eureka, gateway de API. O projeto inclui um aplicativo móvel React Native para clientes.",
-    stack: ["Java", "Spring Boot", "Spring Security", "Keycloak", "PostgreSQL", "Docker", "GitHub Actions", "Kafka", "RabbitMQ", "Eureka", "Api Gateway", "React Native"],
-    repoUrl: "https://github.com/devdiogin/banking-platform-microservices",
+    id: 'modulo-laticinios-erp-sankhya',
+    title: 'Módulo Laticínios — ERP Sankhya',
+    category: 'Corporativo',
+    status: 'Estágio concluído',
+    description: 'Desenvolvimento de módulo corporativo integrado ao ERP Sankhya para ' +
+      'substituição do sistema legado Folha Leite, centralizando processos, integrações ' +
+      'e regras de negócio do setor de laticínios.',
+    highlights: [
+      'Modernização e substituição de sistema legado.',
+      'Integração entre SmartTrivos e ERP Sankhya.',
+      'Centralização de processos e regras de negócio.',
+      'Automação de rotinas operacionais.',
+      'Desenvolvimento orientado à redução de custos operacionais.',
+    ],
+    stack: ['Java 8', 'Spring', 'Gradle', 'Oracle Database', 'ERP Sankhya'],
+    repoUrl: null,
     deployUrl: null,
     featured: true,
+  },
+  {
+    id: 'rasplab',
+    title: 'RaspLab',
+    category: 'Infraestrutura e DevOps',
+    status: 'Em evolução',
+    description: 'Homelab baseado em Raspberry Pi, voltado à infraestrutura, automação e implantação contínua de serviços self-hosted.',
+    highlights: [
+      'CI/CD com GitHub Actions e deploy automatizado.',
+      'Gerenciamento de serviços e redes Docker.',
+      'DNS local e filtragem de tráfego com Pi-hole.',
+      'Proxy reverso e certificados SSL/TLS.',
+      'Cofre de senhas self-hosted com Vaultwarden.',
+    ],
+    stack: [
+      'Linux', 'Raspberry Pi', 'Docker', 'Docker Compose', 'Nginx', 'Pi-hole', 'Git', 'GitHub Actions',
+      'Vaultwarden',
+    ],
+    repoUrl: null,
+    deployUrl: null,
+    featured: true,
+  },
+  {
+    id: 'banking-platform-microsservices',
+    title: 'Banking Platform Microservices',
+    category: 'Backend',
+    status: 'Projeto de estudo',
+    description: 'Projeto de estudo sobre arquitetura de microsserviços no contexto bancário.',
+    highlights: [
+      'Comunicação entre serviços.',
+      'Autenticação com Keycloak.',
+      'Mensageria com RabbitMQ e Kafka.',
+    ],
+    stack: [
+      'Java', 'Spring Boot', 'Spring Security', 'Keycloak', 'PostgreSQL', 'Docker',
+      'GitHub Actions', 'Kafka', 'RabbitMQ', 'Eureka', 'Api Gateway', 'React Native',
+    ],
+    repoUrl: 'https://github.com/devdiogin/banking-platform-microservices',
+    deployUrl: null,
+    featured: true,
+  },
+  {
+    id: 'java-harness',
+    title: 'Java Harness',
+    category: 'Engenharia de Software e IA',
+    status: 'Em evolução',
+    description: 'Harness para agentes de IA no desenvolvimento de aplicações backend Java.',
+    highlights: [
+      'Padronização de arquitetura e código.',
+      'Diretrizes para APIs REST.',
+      'Segurança e testes.',
+      'Boas práticas de persistência.',
+    ],
+    stack: ['Java', 'Spring Boot', 'Markdown', 'Shell Script'],
+    repoUrl: 'https://github.com/devdiogin/java-harness',
+    deployUrl: null,
+    featured: false,
   },
 ];
