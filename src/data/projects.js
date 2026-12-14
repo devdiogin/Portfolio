@@ -67,11 +67,11 @@ export const projects = [
     highlights: [
       'Comunicação entre serviços.',
       'Autenticação com Keycloak.',
-      'Mensageria com RabbitMQ e Kafka.',
+      'Mensageria com RabbitMQ.',
     ],
     stack: [
       'Java', 'Spring Boot', 'Spring Security', 'Keycloak', 'PostgreSQL', 'Docker',
-      'GitHub Actions', 'Kafka', 'RabbitMQ', 'Eureka', 'Api Gateway', 'React Native',
+      'GitHub Actions', 'RabbitMQ', 'Eureka', 'Api Gateway', 'React Native',
     ],
     repoUrl: 'https://github.com/devdiogin/banking-platform-microservices',
     deployUrl: null,
