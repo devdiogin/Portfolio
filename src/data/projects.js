@@ -51,7 +51,7 @@ export const projects = [
       'Cofre de senhas self-hosted com Vaultwarden.',
     ],
     stack: [
-      'Linux', 'Raspberry Pi', 'Docker', 'Docker Compose', 'Nginx', 'Pi-hole', 'Git', 'GitHub Actions',
+      'Linux', 'Raspberry Pi', 'Cloudflare', 'Docker', 'Docker Compose', 'Nginx', 'Pi-hole', 'Git', 'GitHub Actions',
       'Vaultwarden',
     ],
     repoUrl: null,
